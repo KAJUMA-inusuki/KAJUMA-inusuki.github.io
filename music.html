@@ -59,6 +59,19 @@
   .music-card h3 { font-size: 1.05rem; margin-bottom: 2px; }
   .music-card p { color: var(--muted); font-size: 0.9rem; margin-bottom: 10px; }
   audio { width: 100%; }
+  .download-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 16px;
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--accent2);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 700;
+  }
+  .download-btn:hover { border-color: var(--accent2); }
   /* ページ下部のページリンク（縦並び） */
   .page-nav { margin-top: 56px; }
   .page-nav h2 { margin-bottom: 14px; }
@@ -101,9 +114,10 @@
       <!-- ▼ 曲を増やすときは、この card ブロックをコピーして書き換える。
            mp3ファイルは music フォルダに入れる ▼ -->
       <article class="card music-card">
-        <h3>曲名（仮）</h3>
-        <p>曲の説明。ジャンルや制作時期など。</p>
-        <audio controls src="music/example.mp3"></audio>
+        <h3>SODIUM VAPOR 2068</h3>
+        <p></p>
+        <audio controls src="music/SODIUM_VAPOR_2068.mp3"></audio>
+        <a class="download-btn" href="music/SODIUM_VAPOR_2068.mp3" download>ダウンロード</a>
       </article>
       <!-- ▲ 曲カードここまで ▲ -->
 
