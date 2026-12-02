@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>作品タイトル（仮） | ゲーム作品 | KAJUMA-inusuki の作品置き場</title>
+<style>
+  :root {
+    --bg: #0f1420;
+    --surface: #1a2233;
+    --surface2: #232e45;
+    --text: #e8ecf3;
+    --muted: #9aa7bd;
+    --accent: #e5484d;
+    --accent2: #4cc2ff;
+    --border: #2e3a55;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    line-height: 1.7;
+  }
+  a { color: inherit; }
+  .site-header {
+    padding: 28px 20px 22px;
+    text-align: center;
+    background: linear-gradient(160deg, #16203a 0%, #0f1420 70%);
+    border-bottom: 1px solid var(--border);
+  }
+  .site-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+  }
+  .site-title span { color: var(--accent); }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  .work-title { font-size: 1.5rem; margin-bottom: 16px; }
+  .work-thumb {
+    aspect-ratio: 16 / 9;
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--muted);
+    font-size: 0.9rem;
+    text-align: center;
+    margin-bottom: 20px;
+    overflow: hidden;
+  }
+  .work-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .work-body p { margin-bottom: 14px; }
+  .work-body h3 {
+    font-size: 1.05rem;
+    margin: 22px 0 6px;
+    border-left: 4px solid var(--accent);
+    padding-left: 10px;
+  }
+  .id-box {
+    margin-top: 20px;
+    background: var(--surface);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-size: 0.95rem;
+  }
+  .id-box code { color: var(--accent2); font-family: monospace; }
+  .back-to-list { margin-top: 28px; }
+  .back-to-list a { color: var(--accent2); }
+  h2 {
+    font-size: 1.3rem;
+    border-left: 4px solid var(--accent);
+    padding-left: 10px;
+    margin-bottom: 14px;
+  }
+  /* ページ下部のページリンク（縦並び） */
+  .page-nav { margin-top: 56px; }
+  .page-nav-list { display: flex; flex-direction: column; }
+  .page-nav-list a {
+    display: block;
+    padding: 12px 16px;
+    border-top: 1px solid var(--border);
+    text-decoration: none;
+    font-weight: 700;
+  }
+  .page-nav-list a:last-child { border-bottom: 1px solid var(--border); }
+  .page-nav-list a::after { content: " →"; color: var(--accent2); }
+  .page-nav-list a:hover { background: var(--surface); }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.8rem;
+    padding: 24px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+
+<!-- タイトルをクリックするとホームに戻る -->
+<header class="site-header">
+  <a class="site-title" href="index.html">KAJUMA<span>-</span>inusuki の作品置き場</a>
+</header>
+
+<main>
+
+  <!-- ▼ 新しい作品の詳細ページは、このファイルをコピーして
+       ファイル名（work-003.html など）と中身を書き換える ▼ -->
+  <article>
+    <h1 class="work-title">作品タイトル（仮）</h1>
+
+    <div class="work-thumb">スクリーンショットをここに<br>（images フォルダに画像を入れて差し替え）</div>
+    <!-- 画像を使う場合は上の div の中身を消して、代わりにこう書く:
+         <img src="images/work1.jpg" alt="作品のスクリーンショット"> -->
+
+    <div class="work-body">
+      <p>作品の詳しい説明。どんなゲームか、ルールや遊び方を書く。</p>
+      <h3>こだわった所</h3>
+      <p>工夫した仕組みや、作るのが大変だった部分など。</p>
+      <h3>遊び方</h3>
+      <p>下のゲームIDを『はじめてゲームプログラミング』で入力すると遊べます。</p>
+    </div>
+
+    <div class="id-box">
+      ゲームID：<code>G 000 0000 000</code><br>
+      プログラマーID：<code>P 000 0000 000</code>
+    </div>
+
+    <div class="back-to-list"><a href="games.html">← ゲーム作品一覧に戻る</a></div>
+  </article>
+  <!-- ▲ 作品詳細ここまで ▲ -->
+
+  <!-- ページ下部：各ページへのリンク（縦並び） -->
+  <nav class="page-nav">
+    <h2>ページ一覧</h2>
+    <div class="page-nav-list">
+      <a href="index.html">ホーム</a>
+      <a href="games.html">ゲーム作品</a>
+      <a href="music.html">音楽</a>
+      <a href="blog.html">ブログ</a>
+    </div>
+  </nav>
+
+</main>
+
+<footer>© 2026 KAJUMA-inusuki</footer>
+
+</body>
+</html>
