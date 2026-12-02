@@ -1,4 +1,4 @@
-# KAJUMA-inusuki の作品置き場（GitHub Pages）
+# かじゅまの自室（GitHub Pages）
 
 ## ページ構成
 

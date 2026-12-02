@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ゲーム作品 | KAJUMA-inusuki の作品置き場</title>
+<title>ゲーム作品 | かじゅまの自室</title>
 <style>
   :root {
     --bg: #0f1420;
@@ -74,6 +74,9 @@
   .card h3 { font-size: 1.05rem; margin-bottom: 4px; }
   .card p { color: var(--muted); font-size: 0.9rem; }
   .card .more { color: var(--accent2); font-size: 0.85rem; margin-top: 8px; }
+  .card-id { margin-top: 8px; font-size: 0.85rem; color: var(--muted); }
+  .card-id code { color: var(--accent2); font-family: monospace; }
+  .card .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
   /* ページ下部のページリンク（縦並び） */
   .page-nav { margin-top: 56px; }
   .page-nav h2 { margin-bottom: 14px; }
@@ -103,7 +106,7 @@
 
 <!-- タイトルをクリックするとホームに戻る -->
 <header class="site-header">
-  <a class="site-title" href="index.html">KAJUMA<span>-</span>inusuki の作品置き場</a>
+  <a class="site-title" href="index.html">かじゅまの自室</a>
 </header>
 
 <main>
@@ -113,28 +116,18 @@
     <p class="section-note">Nintendo Switch『はじめてゲームプログラミング』で作った作品。カードをクリックすると詳細ページが開きます。</p>
     <div class="grid">
 
-      <!-- ▼ 作品を増やすときは、この card ブロックをコピーして書き換え、
+      <!-- ▼ 作品を増やすときは、下の card ブロックをコピーして書き換え、
            詳細ページ（work-001.html をコピーして work-003.html など）も作る ▼ -->
-      <a class="card" href="work-001.html">
-        <div class="thumb">スクリーンショットをここに<br>（images フォルダに画像を入れて差し替え）</div>
-        <!-- 画像を使う場合は上の div を消して、代わりにこう書く:
-             <img src="images/work1.jpg" alt="作品のスクリーンショット"> -->
+      <a class="card" href="work-002.html">
+        <div class="thumb"><img src="images/car-simulator-mt.jpg" alt="Car Simulator [MT] のスクリーンショット"></div>
         <div class="body">
-          <h3>作品タイトル（仮）</h3>
-          <p>作品の短い説明。詳細はクリック先のページに書く。</p>
+          <h3>Car Simulator [MT]</h3>
+          <p>MT車を再現したシミュレーター。クラッチとシフト操作で走る。</p>
+          <div class="card-id">ゲームID：<code>G 004 4K4 5BL</code></div>
           <div class="more">詳しく見る →</div>
         </div>
       </a>
       <!-- ▲ 作品カードここまで ▲ -->
-
-      <a class="card" href="work-002.html">
-        <img src="images/car-simulator-mt.jpg" alt="Car Simulator [MT] のスクリーンショット">
-        <div class="body">
-          <h3>Car Simulator [MT]</h3>
-          <p>MT車を再現したシミュレーター。クラッチとシフト操作で走る。</p>
-          <div class="more">詳しく見る →</div>
-        </div>
-      </a>
 
     </div>
   </section>
